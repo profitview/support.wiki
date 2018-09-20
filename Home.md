@@ -5,3 +5,10 @@ Welcome to the **ProfitView** wiki!
 ProfitView comes in the form of a Google Chrome extension that can easily be installed on a VPS for 24/7 usage, or if preferred on your local workstation to fulfill it's duty quietly in the background.
 
 Upcoming features include a much simplified setup, more detailed logging and a neat dashboard giving you a quick overview of all active trades and open positions!
+<br><br><br>
+➔ **Step 1:** Get **ProfitView** from the [Google Chrome Web Store](https://profitview.app/get)
+<br><br>
+➔ **Step 2:** [Buy](https://profitview.app/buy) a **ProfitView** license and get your personal unlock code!
+<br>(click here to buy [OCC](https://profitview.app/buy/occ) or [Multipass](https://multipass.profitview.app/) Indicators)
+<br><br>
+➔ **Step 3:** Set up your indicators and alerts on **TradingView** (eg. [OCC](https://occ.profitview.app/) or [Multipass](https://multipass.profitview.app/)
