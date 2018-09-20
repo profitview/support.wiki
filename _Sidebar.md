@@ -7,6 +7,8 @@
 * [FAQ](https://github.com/profitview/support/wiki/FAQ)
 * [VPS](https://github.com/profitview/support/wiki/VPS-Recommendation)
 
+**Syntax**
+
 **Links**
 * [Website](https://profitview.app/)<br>
 * [Discord](https://discord.profitview.app/)<br>
