@@ -12,13 +12,13 @@ Please type `pvtrial` in any channel [Discord](https://discord.profitview.app/) 
 We don’t offer a ProfitView trial however it’s free to try out BitMex Testnet, Coinbase Pro Sandbox and GeminI Sandbox!
 
 ### How much does the OCC & Multipass indicators cost?
-OCC & Multipass is offered at annual cost of 0.02 BTC per year (each)
+OCC & Multipass is offered at annual cost of `0.02` BTC per year (each)
 
 ### How much does ProfitView cost?
 ProfitView 1.0 is offered as a lifetime subscription at a cost of 0.03 BTC
 
 ### Can I setup ProfitView on a VPS? (virtual private server)
-Yes, for a VPS recommendation type `!VPS` in #bot-commands.
+Yes, for a VPS recommendation check [here]().
 Please note that it’s recommended to keep your TradingView tab open at all times.
 
 ### In TradingView alerts I have my alert actions checked, is this correct?
