@@ -3,3 +3,4 @@
 * [Home](https://github.com/profitview/support/wiki)
 * [Purchase-Instructions](https://github.com/profitview/support/wiki/Purchase-Instructions)
 * [Installation](https://github.com/profitview/support/wiki/Installation)
+* [FAQ](https://github.com/profitview/support/wiki/FAQ)
