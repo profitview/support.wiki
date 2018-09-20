@@ -1,4 +1,3 @@
-## Purchase Instructions:
 ➔ **Step 1:** Get **ProfitView** from the [Google Chrome Web Store](https://profitview.app/get)
 <br><br>
 ➔ **Step 2:** [Buy](https://profitview.app/buy) a **ProfitView** license and get your personal unlock code!
