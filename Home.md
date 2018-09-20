@@ -5,7 +5,7 @@
 ProfitView comes in the form of a Google Chrome extension that can easily be installed on a VPS for 24/7 usage, or if preferred on your local workstation to fulfill it's duty quietly in the background.
 
 Upcoming features include a much simplified setup, more detailed logging and a neat dashboard giving you a quick overview of all active trades and open positions!
-
+<br><br>
 ## Purchase Instructions:
 ➔ **Step 1:** Get **ProfitView** from the [Google Chrome Web Store](https://profitview.app/get)
 <br><br>
