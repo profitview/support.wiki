@@ -1,4 +1,4 @@
-![](https://i.imgur.com/jQiPCvs.png)
+![](https://i.imgur.com/uev8COT.png)
 
 **General**
 * [Home](https://github.com/profitview/support/wiki)
