@@ -6,6 +6,7 @@ ProfitView comes in the form of a Google Chrome extension that can easily be ins
 
 Upcoming features include a much simplified setup, more detailed logging and a neat dashboard giving you a quick overview of all active trades and open positions!
 <br><br><br>
+#Purchase Instructions:
 ➔ **Step 1:** Get **ProfitView** from the [Google Chrome Web Store](https://profitview.app/get)
 <br><br>
 ➔ **Step 2:** [Buy](https://profitview.app/buy) a **ProfitView** license and get your personal unlock code!
