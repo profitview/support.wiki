@@ -1,4 +1,4 @@
-# Syntax Guide for: [OCC](https://occ.profitview.app/) & [Multipass](https://multipass.profitview.app/) Indicators: 
+# How to setup syntax in TradingView:
 
 
 **LONG**
