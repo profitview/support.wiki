@@ -1,1 +1,1 @@
-[ProfitView](https://profitview.app/)
+[ProfitView](https://profitview.app/) • [Discord](https://discord.profitview.app/) • [Twitter](https://twitter.profitview.app/)
