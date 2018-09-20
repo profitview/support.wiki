@@ -8,6 +8,7 @@
 * [VPS](https://github.com/profitview/support/wiki/VPS-Recommendation)
 
 **Syntax**
+* [Basic Guide](https://github.com/profitview/support/wiki/Basic-Syntax-Guide)
 
 **Links**
 * [Website](https://profitview.app/)<br>
