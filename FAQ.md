@@ -18,7 +18,7 @@ OCC & Multipass is offered at annual cost of `0.02` BTC per year (each)
 ProfitView 1.0 is offered as a lifetime subscription at a cost of 0.03 BTC
 
 ### Can I setup ProfitView on a VPS? (virtual private server)
-Yes, for a VPS recommendation check [here]().
+Yes, for a VPS recommendation check [here](https://github.com/profitview/support/wiki/VPS-Recommendation).
 Please note that it’s recommended to keep your TradingView tab open at all times.
 
 ### In TradingView alerts I have my alert actions checked, is this correct?
