@@ -1,1 +1,1 @@
-[ProfitView](https://profitview.app/) • [Discord](https://discord.profitview.app/) • [Twitter](https://twitter.profitview.app/)
+![](![](https://i.imgur.com/cG4tlu2.png))[ProfitView](https://profitview.app/) • [Discord](https://discord.profitview.app/) • [Twitter](https://twitter.profitview.app/)
