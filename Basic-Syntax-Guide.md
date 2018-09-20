@@ -1,4 +1,4 @@
-# How to setup syntax in TradingView:
+# How to setup a syntax in TradingView:
 
 
 **LONG**
