@@ -6,7 +6,7 @@
 Once you have received at least two confirmations on the blockchain, you will receive an email containing your registration code. (Please let us know if you haven't received a registration code within 24hr)
 
 ### How do I request a trial for your Indicators?
-Please type `pvtrial` in any channel [Discord](https://discord.profitview.app/) channel. The bot will then DM you, asking for your TradingView username. You will receive another DM once access is granted. Over the weekend it may take a little longer. The Trial Period will last for 5 days.
+Please type `pvtrial` in any [Discord](https://discord.profitview.app/) channel. The bot will then DM you, asking for your TradingView username. You will receive another DM once access is granted. Over the weekend it may take a little longer. The Trial Period will last for 5 days.
 
 ### How do I request a trial for ProfitView?
 We don’t offer a ProfitView trial however it’s free to try out BitMex Testnet, Coinbase Pro Sandbox and GeminI Sandbox!
