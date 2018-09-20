@@ -1,6 +1,6 @@
 # Need to run your PV bot 24/7? Get a cheap VPS.
 
-The [ProfitView](https://profitview.app/) team can recommend the following VPS provider:
+The ProfitView team can recommend the following VPS provider:
 
 ## VPS Hosting Options
 [DigitalOcean](https://m.do.co/c/509078733c3f) - US-based. The gold standard. Locations available world wide.<br>
